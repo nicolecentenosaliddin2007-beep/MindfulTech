@@ -1,3 +1,4 @@
+
 html {
   scroll-behavior: smooth;
 }
@@ -37,7 +38,7 @@ nav ul {
 nav a {
   padding: 5px 5px;
   border-radius: 5px;
-  border: 2px solid transparent;   
+  border: 2px solid transparent;
   text-decoration: none;
   color: #132228;
 }
@@ -56,9 +57,8 @@ nav a:hover {
   max-width: 100%;
 }
 
-
 .band {
-  display: flow-root;   
+  display: flow-root;
 }
 
 .band-quiz {
@@ -69,7 +69,7 @@ nav a:hover {
   background-color: rgb(56, 187, 73);
 }
 
-/* Home section */
+/* HOME SECTION */
 #home {
   min-height: calc(100vh - 97px);
   display: flex;
@@ -95,6 +95,7 @@ nav a:hover {
   from {
     box-shadow: 0 10px 30px rgba(72, 255, 0, 0.15);
   }
+
   to {
     box-shadow: 0 10px 30px rgba(255, 251, 0, 0.35);
   }
@@ -136,9 +137,8 @@ nav a:hover {
   background: #467f66;
   transform: translateY(-3px);
 }
-/* End of Home section */
 
-/* Topics section */
+/* TOPICS SECTION */
 #topics {
   min-height: calc(100vh - 97px);
   display: flex;
@@ -201,9 +201,8 @@ nav a:hover {
   line-height: 1.6;
   color: #3a3a3a;
 }
-/* End of Topics section */
 
-/* Checklist section */
+/* CHECKLIST SECTION */
 #checklist {
   min-height: calc(100vh - 97px);
   display: flex;
@@ -246,7 +245,6 @@ nav a:hover {
   margin-bottom: 0;
 }
 
-/* each row */
 .checklist label {
   display: flex;
   align-items: center;
@@ -268,7 +266,6 @@ nav a:hover {
   box-shadow: 0 4px 12px rgba(90, 158, 128, 0.25);
 }
 
-/* custom checkbox */
 .checklist input {
   appearance: none;
   -webkit-appearance: none;
@@ -304,7 +301,6 @@ nav a:hover {
   outline-offset: 2px;
 }
 
-/* when ticked */
 .checklist label:has(input:checked) {
   background: #bfe3d0;
   border-left-color: #1f4d3a;
@@ -328,11 +324,10 @@ nav a:hover {
     padding: 12px 14px;
   }
 }
-/* End of Checklist section */
 
-/* Challenge section */
+/* CHALLENGE SECTION */
 #challenge.space {
-  background-color: #F6F5EF;
+  background-color: #589C80;
   color: #344E41;
   max-width: 1000px;
   margin: 30px auto;
@@ -426,9 +421,8 @@ nav a:hover {
     font-size: 25px;
   }
 }
-/* End of Challenge section */
 
-/* Quiz section */
+/* QUIZ SECTION */
 #quiz.space {
   background-color: #F6F5EF;
   color: #344E41;
@@ -494,7 +488,6 @@ nav a:hover {
   font-weight: bold;
 }
 
-
 #quiz #q1a:checked + label,
 #quiz #q2a:checked + label,
 #quiz #q3a:checked + label {
@@ -502,7 +495,6 @@ nav a:hover {
   border: 1px solid green;
   color: #1e5631;
 }
-
 
 #quiz #q1b:checked + label,
 #quiz #q1c:checked + label,
@@ -529,9 +521,8 @@ nav a:hover {
     font-size: 15px;
   }
 }
-/* End of Quiz section */
 
-/* Screen Time section */
+/* SCREEN TIME SECTION */
 #screentime {
   max-width: 720px;
   margin: 0 auto;
@@ -589,10 +580,21 @@ nav a:hover {
   text-align: right;
 }
 
-.fill.study   { background: #3A5A40; }
-.fill.social  { background: #E9D8A6; }
-.fill.video   { background: #588157; }
-.fill.message { background: #A3B18A; }
+.fill.study {
+  background: #3A5A40;
+}
+
+.fill.social {
+  background: #E9D8A6;
+}
+
+.fill.video {
+  background: #588157;
+}
+
+.fill.message {
+  background: #A3B18A;
+}
 
 #screentime p.note {
   font-size: 0.95rem;
@@ -605,14 +607,14 @@ nav a:hover {
   .bars li {
     grid-template-columns: 1fr 50px;
   }
+
   .bars .track {
     grid-column: 1 / -1;
     grid-row: 2;
   }
 }
-/* End of Screen Time section */
 
-/* Routine section */
+/* ROUTINE SECTION */
 #routine.space {
   background-color: #EFE6CF;
   color: #344E41;
@@ -632,7 +634,6 @@ nav a:hover {
   padding-bottom: 15px;
 }
 
-
 #routine .timeline {
   list-style: none;
   max-width: 700px;
@@ -640,7 +641,6 @@ nav a:hover {
   padding: 0 0 0 30px;
   border-left: 4px solid #588157;
 }
-
 
 #routine .routine-item {
   position: relative;
@@ -663,7 +663,6 @@ nav a:hover {
   transform: translateY(-3px);
 }
 
-
 #routine .routine-item::before {
   content: "";
   position: absolute;
@@ -677,7 +676,6 @@ nav a:hover {
   box-shadow: 0 2px 6px rgba(52, 78, 65, 0.35);
 }
 
-
 #routine .routine-item > strong {
   display: block;
   font-size: 22px;
@@ -686,7 +684,6 @@ nav a:hover {
   padding-bottom: 8px;
   border-bottom: 2px solid #E9D8A6;
 }
-
 
 #routine .routine-item ul {
   margin: 0;
@@ -718,9 +715,8 @@ nav a:hover {
     font-size: 18px;
   }
 }
-/* End of Routine section */
 
-/* Footer */
+/* FOOTER */
 .site-footer {
   background-color: #344E41;
   color: #F6F5EF;
@@ -794,4 +790,266 @@ nav a:hover {
     text-align: center;
   }
 }
-/* End of Footer */
+
+
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.container,
+main,
+.site-footer {
+    width: 100%;
+    max-width: 100%;
+}
+
+.container {
+    padding: 12px 20px;
+}
+
+header {
+    width: 100%;
+    min-width: 0;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+header h1,
+nav {
+    min-width: 0;
+}
+
+nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 10px;
+}
+
+main > .space,
+main > .band,
+.band > .space {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.cards {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+
+/* TABLET AND SMALLER SCREENS */
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 14px 12px;
+    }
+
+    header {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 12px 8px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        width: 100%;
+        justify-content: center;
+        gap: 10px 14px;
+    }
+
+    nav a {
+        display: inline-block;
+        font-size: 15px;
+    }
+
+    #home {
+        min-height: auto;
+        padding: 65px 20px;
+    }
+
+    #home h1 {
+        font-size: clamp(2rem, 5vw, 2.6rem);
+    }
+
+    #home .tagline {
+        font-size: 1.1rem;
+    }
+
+    .space {
+        min-height: auto;
+    }
+
+    #topics,
+    #checklist {
+        min-height: auto;
+    }
+}
+
+/* MOBILE PHONES */
+@media screen and (max-width: 600px) {
+    .container {
+        padding: 12px 8px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        gap: 8px 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 5px 3px;
+    }
+
+    #home {
+        padding: 55px 18px;
+    }
+
+    #home h1 {
+        font-size: 2rem;
+    }
+
+    #home .tagline {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .home-image {
+        width: 170px;
+        height: 170px;
+    }
+
+    #home .intro {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    #topics {
+        padding: 40px 15px;
+    }
+
+    .topics-title,
+    #checklist h1 {
+        font-size: 2rem;
+    }
+
+    .cards {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    #checklist {
+        padding: 40px 15px;
+    }
+
+    .checklist {
+        padding: 14px;
+    }
+
+    .checklist label {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    #challenge.space,
+    #quiz.space,
+    #routine.space {
+        width: calc(100% - 24px);
+        max-width: 100%;
+        margin: 12px auto;
+        padding: 22px 15px;
+    }
+
+    #challenge h1,
+    #quiz h1,
+    #routine h1 {
+        font-size: 25px;
+    }
+
+    #challenge .days {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #quiz h2 {
+        font-size: 17px;
+        line-height: 1.45;
+    }
+
+    #quiz .choices label {
+        padding: 13px 12px;
+        font-size: 15px;
+    }
+
+    #screentime {
+        width: 100%;
+        padding: 42px 18px;
+    }
+
+    #screentime h1 {
+        font-size: 2rem;
+    }
+
+    #screentime p {
+        font-size: 1rem;
+    }
+
+    .bars li {
+        grid-template-columns: minmax(0, 1fr) 48px;
+        gap: 9px;
+    }
+
+    .bars .label {
+        font-size: 0.9rem;
+        overflow-wrap: anywhere;
+    }
+
+    .bars .track {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+
+    #routine .timeline {
+        padding-left: 22px;
+    }
+
+    #routine .routine-item {
+        padding: 16px;
+    }
+
+    #routine .routine-item::before {
+        left: -38px;
+    }
+
+    .footer-content {
+        grid-template-columns: minmax(0, 1fr);
+        text-align: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+}
